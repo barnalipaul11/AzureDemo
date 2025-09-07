@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Azure Workshop</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f4f6f9;
+      color: #333;
+      text-align: center;
+    }
+    header {
+      background-color: #0078d4;
+      color: white;
+      padding: 20px 0;
+    }
+    h1 {
+      margin: 0;
+    }
+    section {
+      padding: 20px;
+    }
+    .step {
+      background: white;
+      margin: 10px auto;
+      padding: 15px;
+      border-radius: 8px;
+      max-width: 500px;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+    footer {
+      background: #0078d4;
+      color: white;
+      padding: 10px 0;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Azure Workshop</h1>
+    <p>Hands-on: VM, SSH, Blob, Hosting</p>
+  </header>
+
+  <section>
+    <div class="step">
+      <h2>Step 1: Create a VM</h2>
+      <p>Go to Azure Portal → Virtual Machines → Create.</p>
+    </div>
+
+    <div class="step">
+      <h2>Step 2: Generate SSH Key</h2>
+      <p>Use <code>ssh-keygen -t rsa -b 4096</code> to create a key.</p>
+    </div>
+
+    <div class="step">
+      <h2>Step 3: Connect to VM</h2>
+      <p><code>ssh -i key.pem azureuser@vm-ip</code></p>
+    </div>
+
+    <div class="step">
+      <h2>Step 4: Create Blob Storage</h2>
+      <p>Go to Storage Accounts → Create Container → Upload Files.</p>
+    </div>
+
+    <div class="step">
+      <h2>Step 5: Host Website</h2>
+      <p>Enable static website hosting in Azure Storage or use App Service.</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Azure Workshop</p>
+  </footer>
+</body>
+</html>
